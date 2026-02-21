@@ -24,13 +24,13 @@ To play, type `!slots` in chat, followed by a bet amount.
 | 💎💎💎 |x1000 | |
 | 🧔🏽‍♀️🧔🏽‍♀️🧔🏽‍♀️ | x500 | |
 | 🪓🪓🪓 | x200 | |
-| 🏔️🏔️🏔️ | x50 | |
-| 🍺🍺🍺 | x20 | |
+| 🏔️🏔️🏔️ | x30 | |
+| 🍺🍺🍺 | x25 | |
 | ⛏️⛏️⛏️ | x10 | |
 | 🪓🪓 | x20 | Any order |
-| ⛏️⛏️🍺 | x3 | Any order |
-| 🍺🍺⛏️ | x1 | Any order |
-| 🍺🍺 |  x4 | Exactly 2 and no pickaxe |
+| ⛏️⛏️🍺 | x2 | Any order |
+| 🍺🍺⛏️ | x0.25 | Any order |
+| 🍺🍺 |  x3 | Exactly 2 and no pickaxe |
 | 🪓 |  x3 | Exactly one |
-| 🍺 |  x2 | Exactly one |
-| 🪨 |  x0.5 | One or more |
+| 🍺 |  x1 | Exactly one |
+| 🪨 |  x0.25 | One or more |
