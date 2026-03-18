@@ -29,8 +29,8 @@ To play, type `!slots` in chat, followed by a bet amount.
 | ⛏️⛏️⛏️ | x10 | |
 | 🪓🪓 | x20 | Any order |
 | ⛏️⛏️🍺 | x2 | Any order |
-| 🍺🍺⛏️ | x0.25 | Any order |
+| 🍺🍺⛏️ | x0.50 | Any order |
 | 🍺🍺 |  x3 | Exactly 2 and no pickaxe |
 | 🪓 |  x3 | Exactly one |
 | 🍺 |  x1 | Exactly one |
-| 🪨 |  x0.25 | One or more |
+| 🪨 |  x0.50 | One or more |
